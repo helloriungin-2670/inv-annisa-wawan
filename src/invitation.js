@@ -24,8 +24,8 @@ const standing = (id, src, crop, width, depth, x = 0, mirrored = false, sway, gl
 
 const textAnim = { type: 'clarify', dur: 1850, intensity: 0.5 }
 
-// Optional: paste your deployed Google Apps Script Web App URL here to sync RSVPs to Google Sheets.
-export const rsvpEndpoint = ''
+// Google Apps Script Web App URL synced with Annisa & Wawan's Google Sheet RSVP database.
+export const rsvpEndpoint = 'https://script.google.com/macros/s/AKfycbx1CJAoFPhweQBQQSWk7-Gl88AWhfo7Jwmko5qphMh--qs8f-UZZ5iuc4iYaz6aQeG2/exec'
 
 export const content = {
   envelope: {

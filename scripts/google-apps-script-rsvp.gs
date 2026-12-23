@@ -1,7 +1,7 @@
 /**
  * GOOGLE APPS SCRIPT DATABASE - THE ENGAGEMENT OF ANNISA & WAWAN
  * ------------------------------------------------------------------
- * Website Undangan: https://inv-annisa-wawan.riungin.my.id/
+ * Website Undangan: https://annisa-wawan.riungin.my.id/
  *
  * Struktur Sheet "Daftar Tamu" (4 kolom, tanpa Pax):
  *   1. Nama               (Nama tamu undangan)
@@ -19,7 +19,7 @@
 const SPREADSHEET_ID = "";
 
 // URL website undangan resmi (tanpa garis miring di akhir)
-const BASE_URL_UNDANGAN = "https://inv-annisa-wawan.riungin.my.id";
+const BASE_URL_UNDANGAN = "https://annisa-wawan.riungin.my.id";
 
 const SHEET_NAME = "Daftar Tamu";
 
