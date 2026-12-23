@@ -1,0 +1,41 @@
+{
+  "project": "inv-annisa-wawan",
+  "theme": "Refined Airy Baby Blue & Royal Navy — Dainty Bouquet Florals & Subtle Upper Corner Bows",
+  "assets": [
+    {
+      "slot": "backdrop",
+      "source": "annisa_wawan_backdrop_v4_1797986736825.jpg",
+      "description": "1:1 airy watercolor powdery baby-blue sky backdrop preserving the delicate arching top frame, draped pearl strands, and small dusty-blue satin corner bows, updated with smaller dainty bouquet-matched florals (mauve crimson-lipped Phalaenopsis orchids, petite plum lilies, soft peach anthurium, blue/lilac/blush roses, tiny pink pom-pom buds, and slender vertical blush-white amaranthus wisps)."
+    },
+    {
+      "slot": "main",
+      "source": "annisa_wawan_centerpiece_v4_1797986744909.jpg",
+      "description": "Front-elevation refined bridal engagement centerpiece: fluted ivory-and-baby-blue porcelain pedestal with clean pearl-trimmed navy velvet swag (zero bows), open heart-shaped navy velvet ring box with two diamond rings, baroque pearl-draped ivory crest (zero bows), surrounded by dainty well-proportioned bouquet florals and delicate hanging blush-white amaranthus wisps."
+    },
+    {
+      "slot": "lantern",
+      "source": "annisa_wawan_lantern_1797987848633.jpg",
+      "description": "Tall upright symmetrical hexagonal blue-and-ivory porcelain candle lantern with delicate floral brushwork, pearl beading, tiered domed finial roof, warm glowing pillar candle inside frosted arched panes, and royal-navy trimmed pedestal base (positioned slightly further back on left & right inside the 3D diorama)."
+    },
+    {
+      "slot": "coverAccent",
+      "source": "annisa_wawan_side_ornament_v4_1797986791093.jpg",
+      "description": "Upright fluted ivory-and-powder-blue porcelain classical urn (zero bows) holding a daintily proportioned jewel-pastel bouquet matching the client reference photo, kept for the closed envelope upper accents."
+    },
+    {
+      "slot": "plate",
+      "source": "annisa_wawan_plaque_bouquet_1797986311561.jpg",
+      "description": "Landscape wavy-scalloped royal-navy blue gouache event plaque with warm ivory trim, thin baby-blue beaded border, and petite corner floral clusters matching the bouquet (zero ribbon bows) framing a smooth blank center."
+    },
+    {
+      "slot": "floor / grain",
+      "source": "annisa_wawan_floor_bouquet_1797986335084.jpg",
+      "description": "Flat top-down warm-ivory watercolor cotton floor with powdery baby-blue perimeter wash, scalloped navy & baby-blue lace border, and tiny bouquet-matched corner floral sprigs (zero ribbon bows); center fibers sampled and tinted to powdery baby blue for envelope grain."
+    },
+    {
+      "slot": "seal / favicon",
+      "source": "annisa_wawan_seal_1797949488979.jpg",
+      "description": "Irregular-rimmed pearlescent royal-navy wax seal embossed with a dainty satin ribbon bow, tiny heart, and champagne-pearl sparkles (zero text)."
+    }
+  ]
+}
